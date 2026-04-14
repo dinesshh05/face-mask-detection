@@ -1,0 +1,8 @@
+fdenv/
+.fdenv/
+
+.ipynb_checkpoints/
+.vscode/
+__pycache__/
+
+data/
